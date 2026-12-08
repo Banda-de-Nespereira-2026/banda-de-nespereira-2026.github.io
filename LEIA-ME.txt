@@ -1,0 +1,85 @@
+﻿FICHAS DE SÓCIOS — aplicação do telemóvel
+==========================================
+
+Serve para preencher fichas de sócio na rua, no telemóvel (Android ou iPhone), mesmo sem Internet.
+As fichas seguem para o programa Gestão de Sócios num ficheiro protegido (cifrado) que só o programa abre.
+
+1) PÔR A APLICAÇÃO NA INTERNET (uma só vez)
+   A aplicação tem de estar num endereço https:// para os telemóveis a poderem instalar.
+   Pode ser publicada de graça no GitHub Pages:
+     a) Crie uma conta em https://github.com (gratuita).
+     b) Crie um repositório público (por exemplo "fichas") e carregue para lá TODOS os ficheiros desta pasta
+        (index.html, sw.js, manifest.webmanifest, jsQR.js, icone-192.png, icone-512.png).
+     c) No repositório: Settings → Pages → "Deploy from a branch" → main → / (root) → Save.
+     d) Passados uns minutos, a aplicação fica em https://O-SEU-NOME.github.io/fichas/
+   Os ficheiros da aplicação NÃO têm dados de sócios nem chaves: podem ser públicos.
+
+2) NO PROGRAMA (computador)
+   Telemóvel → Telemóveis autorizados:
+     - escreva o endereço da aplicação e carregue em "Gravar endereço";
+     - "Autorizar um telemóvel novo..." → escolha de quem é → aparece um código QR.
+
+3) NO TELEMÓVEL
+   Android: aponte a câmara ao código QR → abre a aplicação já ligada → menu ⋮ → "Instalar aplicação".
+   iPhone: abra o endereço no Safari → Partilhar → "Adicionar ao ecrã principal" → abra a aplicação
+           pelo ícone → "Ler o código QR".
+
+4) NA RUA
+   "Nova ficha de sócio" → preencher → "Guardar ficha". Não precisa de Internet.
+   Para enviar: "Enviar as fichas para o programa" → "Enviar o ficheiro" → WhatsApp ou e-mail.
+   Depois de o ficheiro chegar, carregue em "Sim, apagar as fichas enviadas".
+
+5) NO COMPUTADOR
+   Guarde o ficheiro recebido (Fichas_....fichas.txt) e abra Telemóvel → Fichas recebidas do telemóvel →
+   "Importar ficheiro do telemóvel". Confira cada ficha e carregue em "Aprovar: passar a sócio" (ou "Rejeitar").
+
+6) COTAS COBRADAS PELOS COBRADORES
+   No programa: Telemóvel → Enviar lista de cotas a um cobrador → escolha o cobrador. O programa cria um ficheiro
+   protegido (Lista_cotas_....txt) com as cotas em dívida dos sócios desse cobrador e pergunta se o envia
+   ao cobrador por WhatsApp ou por e-mail.
+   No telemóvel do cobrador: separador "Cotas" → "Abrir a lista de cotas recebida" → escolher o ficheiro.
+   Em Android, com a aplicação instalada, é mais simples: no e-mail (Gmail) ou no WhatsApp, no anexo → Partilhar →
+   "Fichas de Sócios". A aplicação abre e importa a lista logo. (No iPhone não dá: guarde o anexo em Ficheiros e use o botão.)
+   Os telemóveis onde a aplicação já estava instalada podem demorar até um dia a mostrar "Fichas de Sócios" no Partilhar;
+   para ser logo, envie primeiro tudo o que estiver por enviar e só depois desinstale a aplicação e volte a instalá-la.
+   Ao receber uma cota: "Recebi" → forma de pagamento → Confirmar. Funciona sem Internet.
+   A cota sai da lista das cotas para cobrar e passa para "Ver as cotas já cobradas", onde cada uma aparece
+   marcada "Por enviar" (ainda só no telemóvel; pode ser anulada) ou "Enviada ao programa" (com a data do envio).
+   Para enviar: "Enviar para o programa" (segue no mesmo ficheiro que as fichas). O ecrã mostra a lista das cotas e os totais,
+   e essa lista segue também como texto junto com o ficheiro (na mensagem do WhatsApp ou no e-mail).
+   Depois de enviar, as cotas ficam no telemóvel em Cotas → "Ver as cotas já cobradas", marcadas "Enviada" (últimos 30 envios).
+   No programa: Telemóvel → Cotas recebidas pelos cobradores → "Importar ficheiro do telemóvel" → confirmar os
+   pagamentos. As linhas a vermelho têm avisos (valor diferente, cota já paga, sócio de outro cobrador...).
+
+   ENVIAR POR E-MAIL PARA A BANDA: com o e-mail da banda preenchido no programa (Configurações), o ecrã de envio
+   tem o botão "Enviar por e-mail para a banda". Abre o e-mail com o ficheiro anexado e deixa o endereço da banda copiado:
+   no campo "Para", tocar e manter o dedo → "Colar". O endereço chega ao telemóvel no código QR e em cada lista de cotas.
+
+7) ATUALIZAR AS FICHAS DOS SÓCIOS
+   No programa: Telemóvel → "Enviar sócios para atualizar as fichas..." → escolher o cobrador → aparecem os sócios dele,
+   todos marcados (desmarque os que não quiser). Segue no mesmo ficheiro a lista das cotas em dívida.
+   (Também em "Enviar lista de cotas a um cobrador" se pode escolher sócios; aí só vêm marcados os que têm dados em falta.)
+   No telemóvel: separador Fichas → "Fichas a corrigir" → "Corrigir". A ficha tem todos os campos da ficha do programa
+   (também tipo de sócio, data de entrada, situação, autorização de divulgação e uma fotografia nova, se quiser);
+   o telemóvel é obrigatório. Emendar com o sócio → "Guardar correção". A ficha sai de "Fichas a corrigir" e passa para
+   "Fichas por enviar" (ainda se pode abrir e alterar). Confirmada sem alterações, sai da lista e não segue nada.
+   As correções seguem no mesmo ficheiro, com "Enviar para o programa" (só vão os campos que mudaram).
+   No programa: Telemóvel → Correções de dados recebidas → para cada sócio vê o valor atual e o valor novo →
+   "Aprovar correção" (o sócio é atualizado) ou "Rejeitar".
+
+8) SEM FICHEIROS: A CAIXA NA NUVEM
+   No programa: Telemóvel → Telemóveis autorizados → escreva o endereço da caixa (https://....workers.dev/) →
+   "Ligar à nuvem". Depois, em cada telemóvel, "Mostrar o código QR" e ler o código outra vez.
+   A partir daí o telemóvel recebe sozinho as listas (cotas e sócios a corrigir) e manda sozinho as fichas, as cotas
+   recebidas e as correções, logo que tem Internet. Sem Internet guarda tudo e envia mais tarde. O "Enviar para o
+   programa" envia logo; só se a nuvem falhar é que oferece o envio por ficheiro.
+   No programa, as listas vão para a nuvem e o programa vai lá buscar sozinho o que os telemóveis enviaram (ao abrir,
+   ou com "Receber dos telemóveis...").
+   Na nuvem só passa o que ia nos ficheiros, cifrado: a nuvem não consegue ler os dados e a base de dados do programa
+   nunca vai para lá. O código da caixa está em Nuvem\worker.js (Cloudflare Workers, com um KV ligado com o nome CAIXA).
+
+TELEMÓVEL PERDIDO: Telemóvel → Telemóveis autorizados → selecione-o → "Retirar autorização".
+Os ficheiros desse telemóvel deixam de ser aceites.
+
+ATUALIZAR A APLICAÇÃO: depois de mudar algum ficheiro, aumente a VERSAO no início do sw.js
+(por exemplo fichas-socios-v2) e carregue os ficheiros de novo.
