@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.banda_de_nespereira_2026.twa",
+        "sha256_cert_fingerprints": ["C0:83:28:F2:29:65:EE:F4:EB:41:D2:31:19:39:D7:68:53:07:51:29:A4:DE:3F:4B:72:DE:D1:AC:A9:F6:CA:39"]
+      }
+    }]
